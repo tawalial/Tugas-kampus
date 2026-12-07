@@ -1,0 +1,25 @@
+{
+  "name": "@levelup/api",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --config wrangler.toml",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "db:migrate:local": "wrangler d1 migrations apply levelup-db --local --config wrangler.toml",
+    "db:migrate:remote": "wrangler d1 migrations apply levelup-db --remote --config wrangler.toml",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.44.7",
+    "hono": "^4.10.4",
+    "jose": "^6.1.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20261201.0",
+    "drizzle-kit": "^0.31.7",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.50.0"
+  }
+}
