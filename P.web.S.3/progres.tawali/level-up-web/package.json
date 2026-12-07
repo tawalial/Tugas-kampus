@@ -2,12 +2,18 @@
   "name": "levelup",
   "version": "2.0.0",
   "private": true,
-  "workspaces": ["apps/api", "apps/web"],
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
   "scripts": {
     "dev:api": "npm run dev --workspace @levelup/api",
     "dev:web": "npm run dev --workspace @levelup/web",
     "build:web": "npm run build --workspace @levelup/web",
     "typecheck:api": "npm run typecheck --workspace @levelup/api",
     "db:migrate:local": "npm run db:migrate:local --workspace @levelup/api"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.1"
   }
 }
